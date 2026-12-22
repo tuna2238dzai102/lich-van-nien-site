@@ -1,0 +1,24 @@
+name: Cập nhật giá ZCalendar
+on:
+  schedule:
+    # 06:30-23:30 giờ VN (UTC+7), mỗi 30 phút
+    - cron: "0,30 23 * * *"
+    - cron: "0,30 0-16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python update_prices.py
+      - run: |
+          git config user.name "zcalendar-cron"
+          git config user.email "cron@zcalendar.local"
+          git add prices.json
+          git diff --cached --quiet || git commit -m "Cập nhật giá $(date -u +%FT%TZ)"
+          git push
