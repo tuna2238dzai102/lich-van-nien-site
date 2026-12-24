@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:03:43+07:00",
+ "updatedAt": "2026-12-24T12:37:20+07:00",
  "gold": [
   {
    "name": "SJC",
@@ -17,23 +17,23 @@
   },
   {
    "name": "PNJ",
-   "buy": 130200000,
-   "sell": 134500000,
-   "change": 0,
+   "buy": 130500000,
+   "sell": 135100000,
+   "change": 600000,
    "unit": "đồng/lượng"
   },
   {
    "name": "Bảo Tín Minh Châu",
-   "buy": 130000000,
-   "sell": 134500000,
-   "change": 0,
+   "buy": 130200000,
+   "sell": 135100000,
+   "change": 600000,
    "unit": "đồng/lượng"
   },
   {
    "name": "VietinBank Gold",
-   "buy": 130500000,
-   "sell": 134500000,
-   "change": -1200000,
+   "buy": 131100000,
+   "sell": 135100000,
+   "change": 600000,
    "unit": "đồng/lượng"
   }
  ],
@@ -63,24 +63,24 @@
  "oilWorld": [
   {
    "name": "Vàng thế giới XAU/USD",
-   "buy": 3633.83,
-   "sell": 3634.47,
-   "change": 7.449999999999818,
+   "buy": 3647.33,
+   "sell": 3647.97,
+   "change": 6.049999999999727,
    "unit": "USD/oz"
   }
  ],
  "btc": [
   {
    "name": "Bitcoin (BTC)",
-   "buy": 47119,
-   "sell": 47119,
+   "buy": 47412,
+   "sell": 47412,
    "change": 0,
    "unit": "USD"
   },
   {
    "name": "Bitcoin (BTC) quy VND",
-   "buy": 1228166389,
-   "sell": 1228166389,
+   "buy": 1232453138,
+   "sell": 1232453138,
    "change": 0,
    "unit": "đồng"
   }
