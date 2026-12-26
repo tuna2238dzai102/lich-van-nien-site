@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:53:09+07:00",
+ "updatedAt": "2026-12-27T00:32:36+07:00",
  "gold": [
   {
    "name": "SJC",
@@ -72,15 +72,15 @@
  "btc": [
   {
    "name": "Bitcoin (BTC)",
-   "buy": 49248,
-   "sell": 49248,
+   "buy": 49403,
+   "sell": 49403,
    "change": 0,
    "unit": "USD"
   },
   {
    "name": "Bitcoin (BTC) quy VND",
-   "buy": 1279992241,
-   "sell": 1279992241,
+   "buy": 1284023671,
+   "sell": 1284023671,
    "change": 0,
    "unit": "đồng"
   }
