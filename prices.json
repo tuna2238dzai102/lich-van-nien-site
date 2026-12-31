@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-31T21:10:29+07:00",
+ "updatedAt": "2027-01-01T03:59:48+07:00",
  "gold": [
   {
    "name": "SJC",
    "buy": 128900000,
    "sell": 132900000,
-   "change": 600000,
+   "change": 0,
    "unit": "đồng/lượng"
   },
   {
@@ -19,43 +19,43 @@
    "name": "PNJ",
    "buy": 129100000,
    "sell": 133100000,
-   "change": 600000,
+   "change": 0,
    "unit": "đồng/lượng"
   },
   {
    "name": "Bảo Tín Minh Châu",
    "buy": 129100000,
    "sell": 133100000,
-   "change": 600000,
+   "change": 0,
    "unit": "đồng/lượng"
   },
   {
    "name": "VietinBank Gold",
    "buy": 131500000,
    "sell": 134500000,
-   "change": 2000000,
+   "change": 0,
    "unit": "đồng/lượng"
   }
  ],
  "fuelVn": [
   {
    "name": "Xăng E10 RON 95-III (vùng 1)",
-   "buy": 18900,
-   "sell": 18900,
+   "buy": 20790,
+   "sell": 20790,
    "change": 0,
    "unit": "đồng/lít"
   },
   {
    "name": "Xăng E5 RON 92-II (vùng 1)",
-   "buy": 18140,
-   "sell": 18140,
+   "buy": 19950,
+   "sell": 19950,
    "change": 0,
    "unit": "đồng/lít"
   },
   {
    "name": "Dầu diesel 0,05S-II (vùng 1)",
-   "buy": 21510,
-   "sell": 21510,
+   "buy": 23660,
+   "sell": 23660,
    "change": 0,
    "unit": "đồng/lít"
   }
@@ -63,24 +63,24 @@
  "oilWorld": [
   {
    "name": "Vàng thế giới XAU/USD",
-   "buy": 3568.81,
-   "sell": 3569.44,
-   "change": 14.889999999999873,
+   "buy": 3577.27,
+   "sell": 3577.91,
+   "change": 1.3399999999996908,
    "unit": "USD/oz"
   }
  ],
  "btc": [
   {
    "name": "Bitcoin (BTC)",
-   "buy": 50879,
-   "sell": 50879,
+   "buy": 49194,
+   "sell": 49194,
    "change": 0,
    "unit": "USD"
   },
   {
    "name": "Bitcoin (BTC) quy VND",
-   "buy": 1323929378,
-   "sell": 1323929378,
+   "buy": 1280105782,
+   "sell": 1280105782,
    "change": 0,
    "unit": "đồng"
   }
